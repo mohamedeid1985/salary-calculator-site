@@ -1,6 +1,6 @@
 {
     "name": "PeopleFlow Salary Calculator",
-    "short_name": "حاسبة المرتب",
+    "short_name": "PeopleFlow Salary",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F5F5FD",
