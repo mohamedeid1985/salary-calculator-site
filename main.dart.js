@@ -132866,7 +132866,7 @@ l=l.gafH()
 o=(A.a7(a).ga_(0)==="en"?B.K:B.J).h(0,B.zb)
 o.toString
 l=A.b([k,B.df,s,new A.jI(r,new A.anW(m),new A.aj("status-"+this.c,t.O),t.P5),B.cl,q,p,B.cl,A.b8c(A.aa(o,n,n,n,n,n,n,n),B.byx,l,n)],t.D)
-l.push(new A.c6(B.u8,A.aa("Build 20",B.byt,n,n,n,A.P(a).ok.Q,B.fa,n),n))
+l.push(new A.c6(B.u8,A.aa("Build 21",B.byt,n,n,n,A.P(a).ok.Q,B.fa,n),n))
 return A.hD(new A.eD(B.a4n,A.xv(l,n,B.iq,n,!1),n),n,B.byC,n)}}
 A.anT.prototype={
 $1(a){return new A.Cp(this.a,this.b,null)},
@@ -134672,7 +134672,7 @@ for(;;)switch(s){case 0:s=2
 return A.y(q.a.aKW(0,"https://mohamedeid1985.github.io/salary-calculator-site/version.json"),$async$Ee)
 case 2:o=b
 q.a.toString
-p=A.bGe(o,20)
+p=A.bGe(o,21)
 if(q.c!=null&&p!=null)q.al(new A.b2_(q,p))
 return A.B(null,r)}})
 return A.C($async$Ee,r)},
